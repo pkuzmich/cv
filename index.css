@@ -4,7 +4,13 @@ body {
     align-items: center;
     margin: 0;
     padding: 0;
-    font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+    font-family:
+        system-ui,
+        -apple-system,
+        "Segoe UI",
+        Roboto,
+        Arial,
+        sans-serif;
     line-height: 1.6;
 
     --text-secondary: #888888;
@@ -54,7 +60,9 @@ h3.skill-category {
     text-decoration: none;
     color: #000;
     font-size: 14px;
-    transition: background-color 0.2s ease, color 0.2s ease;
+    transition:
+        background-color 0.2s ease,
+        color 0.2s ease;
 }
 
 .cta:hover {
@@ -177,7 +185,13 @@ button {
     border: none;
     border-radius: 5px;
     cursor: pointer;
-    font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+    font-family:
+        system-ui,
+        -apple-system,
+        "Segoe UI",
+        Roboto,
+        Arial,
+        sans-serif;
     font-size: 14px;
     transition: all 0.3s linear;
     min-width: 120px;
@@ -219,12 +233,18 @@ button:hover {
         display: none;
     }
 
-    .experience-list>li {
+    .experience-list > li {
         margin-bottom: 16px;
         page-break-inside: avoid;
     }
 
     a[href]:after {
         content: " (" attr(href) ")";
+    }
+}
+
+@media (max-width: 600px) {
+    button[aria-label="Print or save this CV as PDF"] {
+        position: static;
     }
 }
